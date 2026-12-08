@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "RunClaim",
+    "slug": "runclaim",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "runclaim",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RunClaim uses location to record your walk or run route.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "RunClaim uses background location to keep recording when the screen is locked.",
+        "UIBackgroundModes": [
+          "location"
+        ]
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-web-browser"
+    ]
+  }
+}

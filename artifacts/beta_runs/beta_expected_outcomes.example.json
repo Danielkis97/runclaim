@@ -1,0 +1,14 @@
+{
+  "android_foreground_walk_loop_001.json": {
+    "expected_status": "valid_capture",
+    "notes": "Android development build, foreground short walk loop."
+  },
+  "android_open_route_001.json": {
+    "expected_status": "valid_activity_no_capture",
+    "notes": "Android development build, open A-to-B route."
+  },
+  "android_out_and_back_001.json": {
+    "expected_status": "valid_activity_no_capture",
+    "notes": "Android development build, out-and-back route should not capture."
+  }
+}

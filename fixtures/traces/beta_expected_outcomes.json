@@ -1,0 +1,14 @@
+{
+  "closed_loop_valid.json": {
+    "expected_status": "valid_capture",
+    "notes": "Synthetic closed loop should capture"
+  },
+  "open_route_no_capture.json": {
+    "expected_status": "valid_activity_no_capture",
+    "notes": "Synthetic open route should not capture"
+  },
+  "bad_gps_invalid.json": {
+    "expected_status": "invalid_for_capture",
+    "notes": "Synthetic poor GPS should be invalid"
+  }
+}

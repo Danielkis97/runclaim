@@ -1,0 +1,26 @@
+{
+  "schema": "runclaim.trace.v1",
+  "exported_at": "2026-05-14T18:30:00Z",
+  "activity": {
+    "id": "fixture-open-route",
+    "type": "jog",
+    "started_at": "2026-01-01T00:00:00Z",
+    "ended_at": "2026-01-01T00:09:00Z",
+    "duration_seconds": 540,
+    "moving_duration_seconds": 540,
+    "distance_m": 0,
+    "avg_speed_kmh": 0,
+    "max_speed_kmh": 0,
+    "avg_pace_sec_km": 0,
+    "pause_ratio": 0,
+    "gps_quality_estimate": 90,
+    "points": [
+      {"lat": 52.5, "lng": 13.4, "timestamp": "2026-01-01T00:00:00Z", "accuracy_m": 8, "altitude_m": null, "speed_mps": null, "heading": null, "provider": "synthetic"},
+      {"lat": 52.503, "lng": 13.405, "timestamp": "2026-01-01T00:03:00Z", "accuracy_m": 8, "altitude_m": null, "speed_mps": null, "heading": null, "provider": "synthetic"},
+      {"lat": 52.506, "lng": 13.407, "timestamp": "2026-01-01T00:06:00Z", "accuracy_m": 8, "altitude_m": null, "speed_mps": null, "heading": null, "provider": "synthetic"},
+      {"lat": 52.508, "lng": 13.409, "timestamp": "2026-01-01T00:09:00Z", "accuracy_m": 8, "altitude_m": null, "speed_mps": null, "heading": null, "provider": "synthetic"}
+    ],
+    "status": "finished",
+    "created_at": "2026-01-01T00:00:00Z"
+  }
+}

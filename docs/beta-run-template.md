@@ -1,0 +1,26 @@
+# Beta Run Template
+
+- Tester ID:
+- Device:
+- OS version:
+- App build type:
+- Tracking profile:
+- Foreground permission:
+- Background permission:
+- Battery optimization:
+- Route type:
+- Expected outcome:
+- Actual app behavior:
+- Backend analysis status:
+- Anti-cheat label:
+- Distance app preview:
+- Distance backend:
+- Zone detected:
+- H3 cells:
+- Points:
+- Map result:
+- Trace exported:
+- Replay result:
+- Issue category:
+- Severity:
+- Notes:
